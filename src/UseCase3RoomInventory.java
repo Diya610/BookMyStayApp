@@ -1,5 +1,3 @@
-import java.util.ArrayList;
-import java.util.List;
 
 public class UseCase3RoomInventory {
 
@@ -8,19 +6,24 @@ public class UseCase3RoomInventory {
         System.out.println("====================================");
         System.out.println("           BOOK MY STAY APP");
         System.out.println("     Hotel Booking Management System");
-        System.out.println("             Version 3.0");
+        System.out.println("             Version 3.1");
         System.out.println("====================================");
 
-        List<Room> rooms = new ArrayList<>();
+        // Initialize inventory
+        RoomInventory inventory = new RoomInventory();
 
-        rooms.add(new SingleRoom(5));
-        rooms.add(new DoubleRoom(3));
-        rooms.add(new SuiteRoom(2));
+        // Display inventory
+        inventory.displayInventory();
 
-        System.out.println("\nRoom Inventory:\n");
+        // Example availability check
+        System.out.println("\nChecking Availability:");
+        System.out.println("Single Room Available: " +
+                inventory.getAvailability("Single Room"));
 
-        for (Room room : rooms) {
-            room.displayRoomDetails();
-        }
+        // Example update
+        System.out.println("\nUpdating Inventory...");
+        inventory.updateAvailability("Single Room", 4);
+
+        inventory.displayInventory();
     }
 }
