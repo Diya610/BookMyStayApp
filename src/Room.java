@@ -1,25 +1,25 @@
-/**
- * Abstract class representing a generic hotel room.
- * Defines common attributes shared by all room types.
- */
 abstract class Room {
 
     protected String roomType;
-    protected int numberOfBeds;
-    protected int roomSize;
-    protected double pricePerNight;
+    protected int beds;
+    protected int size;
+    protected double price;
+    protected int availability;
 
-    public Room(String roomType, int numberOfBeds, int roomSize, double pricePerNight) {
+    public Room(String roomType, int beds, int size, double price, int availability) {
         this.roomType = roomType;
-        this.numberOfBeds = numberOfBeds;
-        this.roomSize = roomSize;
-        this.pricePerNight = pricePerNight;
+        this.beds = beds;
+        this.size = size;
+        this.price = price;
+        this.availability = availability;
     }
 
     public void displayRoomDetails() {
         System.out.println("Room Type: " + roomType);
-        System.out.println("Beds: " + numberOfBeds);
-        System.out.println("Room Size: " + roomSize + " sq ft");
-        System.out.println("Price per Night: $" + pricePerNight);
+        System.out.println("Beds: " + beds);
+        System.out.println("Room Size: " + size + " sq ft");
+        System.out.println("Price per Night: $" + price);
+        System.out.println("Available Rooms: " + availability);
+        System.out.println();
     }
 }

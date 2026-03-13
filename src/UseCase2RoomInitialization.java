@@ -9,9 +9,9 @@ public class UseCase2RoomInitialization {
         System.out.println("====================================");
 
         // Create room objects
-        Room singleRoom = new SingleRoom();
-        Room doubleRoom = new DoubleRoom();
-        Room suiteRoom = new SuiteRoom();
+        Room singleRoom = new SingleRoom(5);
+        Room doubleRoom = new DoubleRoom(3);
+        Room suiteRoom = new SuiteRoom(2);
 
         // Static availability variables
         int singleRoomAvailability = 5;

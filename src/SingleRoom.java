@@ -1,9 +1,6 @@
-/**
- * Represents a Single Room type.
- */
 class SingleRoom extends Room {
 
-    public SingleRoom() {
-        super("Single Room", 1, 200, 100.0);
+    public SingleRoom(int availability) {
+        super("Single Room", 1, 200, 100, availability);
     }
 }
